@@ -1,0 +1,217 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFDF8;
+    color: #344638;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #FFFDF8;
+}
+
+header h2 {
+    color: #C58D91;
+    font-size: 26px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #344638;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #C58D91;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 8%;
+    background-color: #F6E8E8;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.subtitle {
+    letter-spacing: 3px;
+    color: #C58D91;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-text > p:not(.subtitle) {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #344638;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #C58D91;
+}
+
+.hero-image {
+    flex: 1;
+    height: 380px;
+    background-image: url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1000");
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
+
+/* FLOWER COLLECTION */
+.flowers {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.flowers h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.flowers > p {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.flower-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.flower-card {
+    flex: 1;
+    background-color: #F6E8E8;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.flower-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.flower-card h3 {
+    margin: 18px 0 8px;
+    font-family: Georgia, serif;
+}
+
+.flower-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* ABOUT */
+.about {
+    background-color: #E9EEE5;
+    text-align: center;
+    padding: 65px 15%;
+}
+
+.about h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: #344638;
+    color: white;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #E9C5C6;
+    font-family: Georgia, serif;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 280px;
+    }
+
+    .flower-container {
+        flex-direction: column;
+    }
+
+    .flower-card img {
+        height: 260px;
+    }
+
+    .about {
+        padding: 50px 8%;
+    }
+}
+
